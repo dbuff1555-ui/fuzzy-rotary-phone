@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.results-container {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.initial-message {
+    font-size: 1.2rem;
+    color: #888;
+}
+
+.initial-message.success {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.loading-message {
+    font-size: 1.2rem;
+    color: #ff6347;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
